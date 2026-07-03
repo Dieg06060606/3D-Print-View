@@ -1,3 +1,4 @@
+https://drive.google.com/file/d/1kOeUYBJI8LcWALSZMpDvAJaQjQVDBz_M/view?usp=sharing
 Visualizador AR para Impressão 3D
 Este projeto consiste em uma aplicação de Realidade Aumentada (AR) desenvolvida em Unity com a integração da Vuforia Engine. O objetivo principal é permitir a visualização tridimensional de modelos de peças antes de sua fabricação em impressoras 3D, facilitando a análise de escala, proporção e detalhes antes do processo de impressão.
 
